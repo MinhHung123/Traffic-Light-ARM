@@ -1,0 +1,5 @@
+../Core/Src/input_reading.c:24:6:button_init_state	2
+../Core/Src/input_reading.c:36:6:button_reading	12
+../Core/Src/input_reading.c:94:5:is_button_pressed	3
+../Core/Src/input_reading.c:103:5:is_button_pressed_1s	3
+../Core/Src/input_reading.c:109:5:is_button_down	2
